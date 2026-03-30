@@ -1,0 +1,19 @@
+{
+    "name": "payment",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "migrate": "node migrations/migrate.js",
+        "start:dev": "node --watch app.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "MIT",
+    "type": "module",
+    "dependencies": {
+        "cors": "^2.8.6",
+        "express": "^5.2.1",
+        "pg": "^8.20.0"
+    }
+}
